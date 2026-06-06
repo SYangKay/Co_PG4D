@@ -1,0 +1,37 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local environments
+.venv/
+venv/
+env/
+
+# IDE/local metadata
+.vscode/
+.agents/
+.codex/
+
+# Training outputs and checkpoints
+out/
+ckpts/
+pretrain/
+opv2v_dataset/OPV2V
+*.pth
+*.pt
+*.ckpt
+*.log
+events.out.tfevents.*
+
+# Build and compiled artifacts
+build/
+dist/
+*.egg-info/
+*.so
+*.o
+*.ninja
+
+# Native/CUDA extension caches
+*.cu.o
+*.cpp.o
